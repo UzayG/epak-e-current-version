@@ -1,0 +1,25 @@
+Epakçe — Tam Proje Kurulum ve Çalıştırma Rehberi
+================================================
+Geliştirici: Alperen Kürşat Güner (Yalova Üniversitesi Çınarcık MYO)
+
+Gereksinimler:
+- Node.js 22.5+ (yerleşik node:sqlite desteği için)
+
+Çalıştırma Adımları:
+1. Bu klasörde terminal açın.
+2. Bağımlılıkları yükleyin:
+   npm install
+3. İsterseniz .env.example dosyasını .env olarak kopyalayıp kendi değerlerinizi girin.
+4. Sunucuyu başlatın:
+   npm start
+5. Tarayıcıda açın:
+   http://localhost:3000
+
+İçerik:
+- public/                    -> Web arayüzü (index.html, style.css, app.js, logo, favicon, dashboard.html)
+- public/epakce-tanitim.mp4  -> Full HD (1920x1080, 02:30) tanıtım videosu
+- app/Http/Controllers/      -> REST API denetleyicileri ve yerel Türkçe AI Asistan (AssistantController.js)
+- app/Models/epakce.sqlite   -> Canlı SQLite veritabanı (32 ürün, 5 satıcı, fiyat geçmişi, kuponlar)
+- routes/api.js              -> /api/v1 uç noktaları
+- scripts/ & tests/          -> Yardımcı analiz betikleri ve test dosyaları
+- server.js                  -> Ana Express sunucusu (güvenlik başlıkları, CORS, hız sınırı)
